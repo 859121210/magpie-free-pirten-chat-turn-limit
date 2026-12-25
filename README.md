@@ -19,7 +19,7 @@ Codex 会在下一次普通模型采样之前执行原生压缩，然后在原�
 先安装 [Magpie](https://github.com/yetone/magpie)，并确保 `magpie` 命令可用，然后执行：
 
 ```sh
-magpie plugin add github:xiangyu5230/magpie-free-pirten-chat-turn-limit
+magpie plugin add github:859121210/magpie-free-pirten-chat-turn-limit
 ```
 
 **默认对 free.pirten.com 启用 100 轮压缩保护。**
@@ -161,7 +161,7 @@ magpie plugin rm magpie-free-pirten-chat-turn-limit
 单元测试仅需现代 Node.js（建议 22 或更新版本），无第三方 npm 依赖：
 
 ```sh
-git clone https://github.com/xiangyu5230/magpie-free-pirten-chat-turn-limit.git
+git clone https://github.com/859121210/magpie-free-pirten-chat-turn-limit.git
 cd magpie-free-pirten-chat-turn-limit
 npm test
 ```
